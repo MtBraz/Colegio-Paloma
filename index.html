@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Colégio Paloma — Desde 1992, cultivando sonhos com conhecimento | Santa Maria, DF</title>
+<meta name="description" content="Colégio Paloma em Santa Maria Sul, DF. Do Infantil ao Ensino Médio, com Tempo Integral, desde 1992 cultivando sonhos com conhecimento. Matrículas abertas — agende uma visita.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#08245e; --blue:#0f47c4; --blue2:#1a63e8; --sky:#e8f0ff;
+  --yellow:#ffc400; --yellow2:#ffd84d; --green:#22a85c; --ink:#14213d;
+  --muted:#52607a; --bg:#fffaf0; --card:#ffffff; --radius:24px;
+  --shadow:0 18px 40px rgba(8,36,94,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Nunito Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden;line-height:1.55}
+h1,h2,h3,.display{font-family:"Fredoka",sans-serif;line-height:1.08;letter-spacing:.2px}
+img,svg{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{scroll-margin-top:92px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:13px;letter-spacing:2.2px;text-transform:uppercase;color:var(--blue)}
+.eyebrow::before{content:"";width:26px;height:4px;border-radius:99px;background:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 28px;border-radius:999px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:17px;border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.btn:active{transform:scale(.97)}
+.btn-yellow{background:var(--yellow);color:var(--navy);box-shadow:0 6px 0 #d9a400}
+.btn-yellow:hover{transform:translateY(-2px);box-shadow:0 8px 0 #d9a400}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 6px 0 var(--navy)}
+.btn-wa{background:#22b45e;color:#fff;box-shadow:0 6px 0 #14803f}
+
+/* HEADER */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(8,36,94,.96);backdrop-filter:blur(10px);color:#fff}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;min-height:48px;flex:none}
+.logo-plate{display:inline-flex;align-items:center;background:#fff;border-radius:14px;padding:7px 12px;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.logo-img{width:158px;height:auto}
+.hero-logo{width:148px;height:auto;margin:12px 0 14px}
+.foot-logo{margin-bottom:14px}
+.foot-logo .logo-img{width:166px}
+@media(max-width:600px){.logo-plate{padding:6px 10px;border-radius:12px}.logo-img{width:146px}.hero-logo{width:138px}}
+nav{display:flex;gap:6px;align-items:center}
+nav a{padding:12px 14px;border-radius:999px;font-weight:800;font-size:15px;color:#dbe7ff;min-height:48px;display:inline-flex;align-items:center}
+nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.nav-cta{background:var(--yellow)!important;color:var(--navy)!important}
+.burger{display:none;width:52px;height:52px;border-radius:16px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:24px;cursor:pointer}
+.mobile-menu{display:none;background:var(--navy);padding:8px 20px 22px}
+.mobile-menu a{display:flex;align-items:center;min-height:54px;padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.12);font-weight:800;color:#eaf1ff;font-size:17px}
+.mobile-menu.open{display:block}
+
+/* HERO */
+.hero{position:relative;background:radial-gradient(900px 520px at 85% -10%,#2a6df0 0%,transparent 55%),linear-gradient(160deg,#0a2f7d 0%,var(--navy) 58%,#061a47 100%);color:#fff;padding:148px 0 0;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-130px;top:110px;width:420px;height:420px;border-radius:50%;border:64px solid rgba(255,196,0,.14)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,196,0,.16);border:1.5px solid rgba(255,196,0,.65);color:var(--yellow2);font-weight:800;font-size:14px;padding:10px 18px;border-radius:999px}
+.badge i{width:9px;height:9px;border-radius:50%;background:var(--yellow);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(42px,6.2vw,72px);font-weight:700;margin:22px 0 18px}
+.hero h1 .hl{color:var(--yellow)}
+.hero h1 .gr{color:#4ade80}
+.hero p.lead{font-size:clamp(17px,2vw,20px);color:#cfdefc;max-width:560px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-proof{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.proof{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:14px 18px;min-width:132px}
+.proof b{font-family:"Fredoka",sans-serif;font-size:24px;display:block;color:#fff}
+.proof span{font-size:13px;color:#bcd2ff;font-weight:700}
+.hero-card{position:relative;background:#fff;color:var(--ink);border-radius:32px;padding:30px;box-shadow:var(--shadow);transform:rotate(1.2deg)}
+.hero-card .tag{position:absolute;top:-16px;left:26px;background:var(--green);color:#fff;font-family:"Fredoka",sans-serif;font-weight:600;padding:8px 18px;border-radius:999px;transform:rotate(-2deg)}
+.hero-card h3{font-size:26px;color:var(--navy);margin:8px 0 6px}
+.hero-card p{color:var(--muted);font-size:15.5px}
+.mini-quote{margin-top:18px;background:var(--sky);border-left:6px solid var(--yellow);border-radius:16px;padding:16px 18px}
+.mini-quote p{color:var(--navy);font-weight:700;font-size:15.5px}
+.mini-quote small{display:block;margin-top:8px;color:var(--muted);font-weight:800}
+.wave{display:block;width:100%;height:74px;margin-top:64px;position:relative;z-index:2}
+
+/* SECTIONS */
+.section{padding:84px 0}
+.section-head{max-width:720px;margin-bottom:42px}
+.section-head h2{font-size:clamp(32px,4.4vw,48px);color:var(--navy);margin:14px 0 12px}
+.section-head p{color:var(--muted);font-size:17.5px}
+.center{margin-inline:auto;text-align:center}
+.center .eyebrow{justify-content:center}
+
+/* HISTORIA */
+.hist-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.hist-card{background:var(--card);border-radius:var(--radius);padding:34px;box-shadow:0 10px 30px rgba(8,36,94,.08);border:1px solid #eef1f8}
+.hist-card.big{background:linear-gradient(150deg,var(--blue),var(--navy));color:#fff}
+.hist-card.big p{color:#cfdefc}
+.hist-card h3{font-size:25px;color:var(--navy);margin-bottom:10px}
+.hist-card.big h3{color:#fff}
+.hist-card p{color:var(--muted);font-size:16.5px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.value{background:#fff;border:1px solid #eef1f8;border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(8,36,94,.06)}
+.value .ico{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;font-size:26px;margin-bottom:14px}
+.value h3{font-size:19px;color:var(--navy);margin-bottom:6px}
+.value p{color:var(--muted);font-size:15px}
+
+/* SEGMENTOS */
+.seg{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.seg::before{content:"";position:absolute;left:-160px;bottom:-180px;width:460px;height:460px;border-radius:50%;background:rgba(255,196,0,.12)}
+.seg .section-head h2{color:#fff}
+.seg .section-head p{color:#bcd2ff}
+.seg .eyebrow{color:var(--yellow2)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2}
+.tab{min-height:54px;padding:13px 24px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#dbe7ff;font-family:"Fredoka",sans-serif;font-weight:600;font-size:16.5px;cursor:pointer}
+.tab.active{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+.seg-panel{position:relative;z-index:2;margin-top:26px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:28px;padding:36px;display:none}
+.seg-panel.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.seg-panel h3{font-size:30px;margin-bottom:10px}
+.seg-panel p{color:#cfdefc;font-size:17px;max-width:760px}
+.seg-list{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.seg-list li{list-style:none;background:rgba(255,196,0,.16);color:var(--yellow2);font-weight:800;font-size:14.5px;padding:10px 16px;border-radius:999px}
+
+/* ESTRUTURA */
+.struct-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.struct{border-radius:26px;padding:30px;color:#fff;min-height:210px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.struct .ico{font-size:40px;margin-bottom:auto}
+.struct h3{font-size:23px;margin:18px 0 6px}
+.struct p{color:rgba(255,255,255,.88);font-size:15px}
+.s1{background:linear-gradient(150deg,#1a63e8,#08245e)} .s2{background:linear-gradient(150deg,#0ea5b7,#075e75)}
+.s3{background:linear-gradient(150deg,#22a85c,#0d6e39)} .s4{background:linear-gradient(150deg,#f59e0b,#b45309)}
+.s5{background:linear-gradient(150deg,#7c3aed,#4c1d95)} .s6{background:linear-gradient(150deg,#ec4899,#9d174d)}
+.partners{margin-top:26px;background:#fff;border:1px dashed #c7d4f2;border-radius:20px;padding:22px 26px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.partners b{color:var(--navy);font-family:"Fredoka",sans-serif}
+.partners span{background:var(--sky);color:var(--blue);font-weight:800;font-size:14px;padding:9px 16px;border-radius:999px}
+
+/* TIMELINE + VALORES REAIS */
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.tl{background:#fff;border:1px solid #eef1f8;border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(8,36,94,.06)}
+.tl b{font-family:"Fredoka",sans-serif;font-size:26px;color:var(--blue);display:block}
+.tl h3{font-size:18px;color:var(--navy);margin:4px 0 6px}
+.tl p{color:var(--muted);font-size:15px}
+.value-chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+.value-chips span{background:#fff;border:1.5px solid #dbe7ff;color:var(--navy);font-weight:800;font-size:14px;padding:9px 15px;border-radius:999px}
+.mission{margin-top:26px;background:var(--sky);border-radius:20px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.mission h3{color:var(--navy);font-size:20px;margin-bottom:7px}
+.mission p{color:var(--muted);font-size:15.5px}
+
+/* TEMPO INTEGRAL */
+.integral{background:linear-gradient(150deg,#0d6e39,#22a85c 55%,#57c785);color:#fff;position:relative;overflow:hidden}
+.integral::after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;border:56px solid rgba(255,255,255,.14)}
+.integral .section-head h2{color:#fff}.integral .section-head p{color:#dcf7e7}.integral .eyebrow{color:var(--yellow2)}
+.integral-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;position:relative;z-index:2}
+.integral-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:26px;padding:30px}
+.integral-card h3{font-size:24px;margin-bottom:10px}
+.integral-card p{color:#e7f9ee;font-size:16px}
+.integral-time{font-family:"Fredoka",sans-serif;font-size:clamp(34px,5vw,52px);font-weight:700;line-height:1;color:var(--yellow2);margin:8px 0}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:11px;list-style:none}
+.benefits li{background:rgba(255,255,255,.13);border-radius:14px;padding:13px 15px;font-weight:800;font-size:14.5px}
+.integral .btn{margin-top:24px}
+
+/* VIDA NO PALOMA / PUBLICAÇÕES */
+.vida-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vida-card{background:#fff;border:1px solid #eef1f8;border-radius:22px;padding:26px;box-shadow:0 8px 24px rgba(8,36,94,.06)}
+.vida-card time{display:inline-block;background:#fff3d6;color:#8a5a00;font-weight:800;font-size:13px;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.vida-card h3{color:var(--navy);font-size:20px;margin-bottom:7px}
+.vida-card p{color:var(--muted);font-size:15px}
+.struct-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+.struct-list span{background:#fff;border:1.5px solid #dbe7ff;color:var(--navy);font-weight:800;font-size:14px;padding:9px 15px;border-radius:999px}
+
+/* DEPOIMENTOS */
+.depo{background:linear-gradient(180deg,#fff3d6,var(--bg))}
+.depo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.depo-card{background:#fff;border-radius:26px;padding:30px;box-shadow:0 12px 32px rgba(8,36,94,.09);display:flex;flex-direction:column;border-top:7px solid var(--yellow)}
+.depo-card:nth-child(2){border-top-color:var(--green)} .depo-card:nth-child(3){border-top-color:var(--blue2)}
+.depo-card:nth-child(4){border-top-color:var(--blue2)} .depo-card:nth-child(5){border-top-color:var(--yellow)} .depo-card:nth-child(6){border-top-color:var(--green)}
+.stars{color:#f5a623;letter-spacing:3px;font-size:17px;margin-bottom:14px}
+.depo-card blockquote{font-size:16.5px;color:#2b3a5c;font-weight:600;flex:1}
+.depo-who{display:flex;align-items:center;gap:13px;margin-top:22px}
+.avatar{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:"Fredoka",sans-serif;font-weight:700;color:#fff;font-size:18px}
+.depo-who b{display:block;color:var(--navy);font-size:16px;line-height:1.2}
+.depo-who span{font-size:13.5px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:1px}
+
+/* MATRICULA */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#fff;border-radius:24px;padding:28px;border:1px solid #eef1f8;box-shadow:0 8px 24px rgba(8,36,94,.06)}
+.step .num{width:50px;height:50px;border-radius:16px;background:var(--yellow);color:var(--navy);font-family:"Fredoka",sans-serif;font-weight:700;font-size:22px;display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:19px;color:var(--navy);margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+
+/* FAQ + CONTATO */
+.faq-contact{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.faq-contact>*{min-width:0}
+.contact-info span{overflow-wrap:anywhere}
+details{background:#fff;border:1px solid #e7edf9;border-radius:18px;margin-bottom:12px;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:20px 22px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:17.5px;color:var(--navy);display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:60px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--blue);flex:none}
+details[open] summary::after{content:"–"}
+details p{padding:0 22px 20px;color:var(--muted);font-size:15.5px}
+.contact-card{background:linear-gradient(155deg,var(--blue),var(--navy));color:#fff;border-radius:28px;padding:36px;box-shadow:var(--shadow)}
+.contact-card h3{font-size:28px;margin-bottom:8px}
+.contact-card>p{color:#cfdefc;margin-bottom:22px}
+.contact-card label{display:block;font-weight:800;font-size:14px;margin:16px 0 7px;color:#dbe7ff}
+.contact-card input,.contact-card select,.contact-card textarea{width:100%;min-height:56px;padding:14px 16px;border-radius:14px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font:inherit;font-size:16px}
+.contact-card select option{color:var(--ink)}
+.contact-card input::placeholder,.contact-card textarea::placeholder{color:#9db6e8}
+.contact-card .btn{width:100%;margin-top:22px}
+.contact-info{margin-top:20px;display:grid;gap:8px;font-weight:700;color:#dbe7ff;font-size:15.5px}
+
+footer{background:#061a47;color:#bcd2ff;padding:52px 0 110px}
+.foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+footer b{color:#fff;font-family:"Fredoka",sans-serif;font-size:19px}
+.demo-note{margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#7f96c4}
+.wa-float{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;width:64px;height:64px;border-radius:50%;background:#22b45e;display:grid;place-items:center;box-shadow:0 12px 28px rgba(20,128,63,.45)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+
+@media(max-width:960px){
+  nav{display:none}.burger{display:block}
+  .hero{padding-top:124px}.hero-grid{grid-template-columns:1fr;gap:36px}
+  .hist-grid,.faq-contact{grid-template-columns:1fr}
+  .values,.struct-grid,.depo-grid,.timeline,.vida-grid{grid-template-columns:1fr 1fr}
+  .integral-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .section{padding:62px 0}
+}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 32px)}
+  .hero h1{font-size:41px}
+  .hero-ctas .btn{width:100%}
+  .proof{flex:1;min-width:calc(50% - 6px)}
+  .values,.struct-grid,.depo-grid,.steps,.timeline,.vida-grid,.mission,.benefits{grid-template-columns:1fr}
+  .seg-panel,.contact-card,.hist-card,.integral-card{padding:26px 22px}
+  .hero-card{transform:none;padding:26px 22px}
+  .tab{flex:1;padding-inline:12px;font-size:15.5px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== MOTION PREMIUM (CSS/JS puro, leve) ===== */
+#scrollProgress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:60;background:linear-gradient(90deg,var(--yellow),#4ade80);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+header{transition:box-shadow .3s ease}
+header.scrolled{box-shadow:0 14px 34px rgba(3,16,48,.35)}
+
+/* Entrada do hero em cascata */
+@keyframes heroUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes heroCardIn{from{opacity:0;transform:translateY(36px) rotate(4deg) scale(.97)}to{opacity:1;transform:rotate(1.2deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes tagPop{0%{opacity:0;transform:rotate(-8deg) scale(.7)}70%{opacity:1;transform:rotate(1deg) scale(1.06)}100%{opacity:1;transform:rotate(-2deg) scale(1)}}
+.hero .badge{animation:heroUp .7s cubic-bezier(.22,1,.36,1) .05s both}
+.hero h1{animation:heroUp .8s cubic-bezier(.22,1,.36,1) .16s both}
+.hero p.lead{animation:heroUp .8s cubic-bezier(.22,1,.36,1) .3s both}
+.hero-ctas{animation:heroUp .8s cubic-bezier(.22,1,.36,1) .44s both}
+.hero-proof .proof{animation:heroUp .7s cubic-bezier(.22,1,.36,1) both}
+.hero-proof .proof:nth-child(1){animation-delay:.58s}.hero-proof .proof:nth-child(2){animation-delay:.68s}
+.hero-proof .proof:nth-child(3){animation-delay:.78s}.hero-proof .proof:nth-child(4){animation-delay:.88s}
+.hero-card{animation:heroCardIn .95s cubic-bezier(.22,1,.36,1) .38s both}
+.hero-card .tag{animation:tagPop .6s cubic-bezier(.34,1.56,.64,1) .95s both}
+.hero-logo{animation:floaty 5.5s ease-in-out 1.6s infinite;will-change:transform}
+@media(max-width:960px){
+  @keyframes heroCardIn{from{opacity:0;transform:translateY(30px) scale(.98)}to{opacity:1;transform:none}}
+}
+
+/* Brilho que varre o CTA principal */
+.btn-yellow{position:relative;overflow:hidden}
+.btn-yellow::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn-yellow:hover::after,.btn-yellow:focus-visible::after{left:125%}
+.btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.2)}
+.btn-blue:hover,.btn-wa:hover{transform:translateY(-2px)}
+
+/* Reveal ao rolar (só com JS; sem JS tudo visível) */
+.reveal{opacity:0;transform:translateY(26px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .7s ease var(--d,0s),transform .7s cubic-bezier(.22,1,.36,1) var(--d,0s),box-shadow .3s ease}
+.reveal.settled{transition:transform .3s ease,box-shadow .3s ease,opacity .3s ease}
+.section-head .eyebrow::before{transition:width .8s cubic-bezier(.22,1,.36,1) .15s}
+.section-head.reveal .eyebrow::before{width:0}
+.section-head.reveal.in .eyebrow::before{width:26px}
+
+/* Hover: elevação suave nos cards */
+.hist-card,.value,.tl,.vida-card,.depo-card,.integral-card,.proof,.struct,.mission,.partners{transition:transform .3s ease,box-shadow .3s ease}
+.hist-card:hover,.value:hover,.tl:hover,.vida-card:hover,.depo-card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(8,36,94,.16)}
+.integral-card:hover{transform:translateY(-5px)}
+.proof:hover{transform:translateY(-4px);background:rgba(255,255,255,.15)}
+.struct:hover{transform:translateY(-6px)}
+.struct .ico{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.struct:hover .ico{transform:scale(1.18) rotate(-6deg)}
+.value .ico{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.value:hover .ico{transform:scale(1.12) rotate(-5deg)}
+.depo-card .stars{transition:letter-spacing .35s ease}
+.depo-card:hover .stars{letter-spacing:4px}
+.value-chips span{transition:transform .25s ease,background .25s ease,color .25s ease}
+.value-chips span:hover{transform:translateY(-3px) rotate(-1deg);background:var(--yellow);color:var(--navy)}
+.partners span{transition:transform .25s ease}
+.partners span:hover{transform:translateY(-3px)}
+
+/* Abas de segmentos */
+.tab{transition:background .3s ease,color .3s ease,border-color .3s ease,transform .2s ease}
+.tab:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.7)}
+.tab:active{transform:scale(.96)}
+.tab.active{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,196,0,.35)}
+.seg-panel.active{animation:segIn .45s cubic-bezier(.22,1,.36,1)}
+@keyframes segIn{from{opacity:0;transform:translateY(16px) scale(.995)}to{opacity:1;transform:none}}
+.seg-panel.active .seg-list li{animation:chipIn .5s cubic-bezier(.34,1.56,.64,1) both}
+.seg-panel.active .seg-list li:nth-child(1){animation-delay:.08s}.seg-panel.active .seg-list li:nth-child(2){animation-delay:.16s}
+.seg-panel.active .seg-list li:nth-child(3){animation-delay:.24s}.seg-panel.active .seg-list li:nth-child(4){animation-delay:.32s}
+@keyframes chipIn{from{opacity:0;transform:translateY(12px) scale(.85)}to{opacity:1;transform:none}}
+
+/* Menu mobile deslizando */
+.mobile-menu.open{animation:menuIn .35s cubic-bezier(.22,1,.36,1)}
+@keyframes menuIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+
+
+.step{transition:transform .3s ease,box-shadow .3s ease}
+.step:hover{transform:translateY(-6px)}
+.step .num{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.step:hover .num{transform:scale(1.15) rotate(-6deg)}
+details{transition:box-shadow .3s ease,transform .3s ease}
+details:hover{box-shadow:0 14px 30px rgba(8,36,94,.12)}
+.wa-float{transition:transform .25s ease}
+.wa-float:hover{transform:scale(1.08) rotate(4deg)}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid rgba(34,180,94,.55);animation:waRing 2.4s ease-out infinite;pointer-events:none}
+@keyframes waRing{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.45);opacity:0}}
+
+/* Respeito a quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .hero-logo{animation:none!important}
+  #scrollProgress{display:none}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#inicio" aria-label="Colégio Paloma — início">
+      <span class="logo-plate"><img class="logo-img" src="data:image/png;base64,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" alt="Colégio Paloma" width="384" height="100"></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#historia">História</a><a href="#segmentos">Segmentos</a><a href="#tempo-integral">Tempo Integral</a><a href="#estrutura">Estrutura</a>
+      <a href="#depoimentos">Depoimentos</a><a href="#contato" class="nav-cta">Matrículas abertas</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#historia">História</a><a href="#segmentos">Segmentos</a><a href="#tempo-integral">Tempo Integral</a><a href="#estrutura">Estrutura</a>
+    <a href="#vida">Vida no Paloma</a><a href="#depoimentos">Depoimentos</a><a href="#matricula">Matrícula</a><a href="#contato">Contato</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i></i> Matrículas abertas · Infantil ao Médio + Tempo Integral</span>
+        <h1>Desde 1992, cultivando <span class="hl">sonhos</span> com <span class="gr">conhecimento</span>.</h1>
+        <p class="lead">Em Santa Maria Sul, o Colégio Paloma forma gerações com tradição, acolhimento e compromisso — com Tempo Integral para o Infantil e o Fundamental I e aprendizado que vai muito além da sala de aula.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-yellow" href="#contato">Agendar uma visita →</a>
+          <a class="btn btn-ghost" href="#depoimentos">Ouvir quem vive o Paloma</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof"><b>1992</b><span>tradição em Santa Maria</span></div>
+          <div class="proof"><b>Infantil → Médio</b><span>toda a jornada escolar</span></div>
+          <div class="proof"><b>7h–18h45</b><span>Tempo Integral · seg a sex</span></div>
+          <div class="proof"><b>Gerações</b><span>ex-alunos com filhos aqui</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <span class="tag">💙 Tradição que acolhe</span>
+        <img class="hero-logo" src="data:image/png;base64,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" alt="Colégio Paloma" width="384" height="100">
+        <h3>Uma escola que a família escolhe — e escolhe de novo.</h3>
+        <p>Quem estudou no Paloma volta para matricular os filhos. Quem ensina aqui, fica por décadas. Isso não se compra: se constrói, ano após ano, desde 1992.</p>
+        <div class="mini-quote">
+          <p>“Estudei no Colégio Paloma e hoje tenho dois filhos que também estudam no Paloma. A gratidão fez com que eu a escolhesse para formar meus filhos.”</p>
+          <small>Camila Torres · ex-aluna e mãe de alunos</small>
+        </div>
+      </aside>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 74" preserveAspectRatio="none" aria-hidden="true"><path d="M0 44 C240 84 480 4 720 34 C960 64 1200 14 1440 44 L1440 74 L0 74 Z" fill="#fffaf0"/></svg>
+  </section>
+
+  <!-- HISTÓRIA -->
+  <section class="section" id="historia">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Nossa história</span>
+        <h2>Tradição, acolhimento e compromisso</h2>
+        <p>Venha fazer parte de uma trajetória marcada por tradição, acolhimento e compromisso com cada aluno e cada família.</p>
+      </div>
+      <div class="hist-grid">
+        <article class="hist-card big">
+          <h3>Um sonho que nasceu com Santa Maria</h3>
+          <p>Em 18 de agosto de 1992, nascia a Creche Paloma — nome em homenagem à primogênita do fundador. O que começou cuidando das crianças enquanto os pais trabalhavam virou uma escola que forma gerações inteiras.</p>
+        </article>
+        <article class="hist-card">
+          <h3>Parceria com a família</h3>
+          <p>Educação com valores, ensino que inspira e uma equipe que conhece cada criança pelo nome. Aqui, a família participa de perto de cada conquista.</p>
+        </article>
+      </div>
+      <div class="timeline" aria-label="Linha do tempo do Colégio Paloma">
+        <article class="tl"><b>1990</b><h3>O primeiro passo</h3><p>Em um lote de 126 m² na Quadra 208, no início de Santa Maria, nasce o projeto.</p></article>
+        <article class="tl"><b>1992</b><h3>Creche Paloma</h3><p>Começa a história de acolhimento, segurança e futuro para as famílias.</p></article>
+        <article class="tl"><b>2000</b><h3>Colégio Paloma</h3><p>Novo nome, nova identidade e o compromisso de crescer com a comunidade.</p></article>
+        <article class="tl"><b>2005</b><h3>Sede atual</h3><p>Inauguração na QR 307, Conj. V, Lt. 02, com mais espaço e estrutura.</p></article>
+        <article class="tl"><b>2008</b><h3>Fundamental completo + Médio</h3><p>A jornada fica completa: do Infantil à formatura, sem trocar de escola.</p></article>
+        <article class="tl"><b>2017</b><h3>Chega a Palominha</h3><p>Nos 25 anos, nova logo e a mascote que virou símbolo de carinho e identidade.</p></article>
+      </div>
+      <div class="mission">
+        <div><h3>🎯 Nossa missão</h3><p>Promover uma educação de qualidade, centrada no desenvolvimento integral, valorizando cidadania, conhecimento contínuo e os aspectos sociais, afetivos, éticos e cognitivos.</p></div>
+        <div><h3>🔭 Nossa visão</h3><p>Ser referência no setor da educação, com qualidade de ensino, ética e comprometimento.</p></div>
+      </div>
+      <div class="value-chips" aria-label="Valores do Colégio Paloma">
+        <span>Amizade</span><span>Cidadania</span><span>Empatia</span><span>Ética</span><span>Excelência</span><span>Honestidade</span>
+        <span>Integridade</span><span>Parceria</span><span>Pertencimento</span><span>Respeito</span><span>Responsabilidade</span><span>Solidariedade</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEGMENTOS -->
+  <section class="section seg" id="segmentos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Segmentos</span>
+        <h2>Do Infantil ao Ensino Médio</h2>
+        <p>Uma jornada completa, sem precisar trocar de escola a cada etapa. Toque em um segmento para conhecer.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Segmentos de ensino">
+        <button class="tab active" data-seg="infantil" role="tab">Educação Infantil</button>
+        <button class="tab" data-seg="fund1" role="tab">Fundamental I</button>
+        <button class="tab" data-seg="fund2" role="tab">Fundamental II</button>
+        <button class="tab" data-seg="medio" role="tab">Ensino Médio</button>
+      </div>
+      <article class="seg-panel active" id="seg-infantil">
+        <h3>Educação Infantil</h3>
+        <p><strong>Um mundo de brincadeiras e aprendizados.</strong> Maternal I e II e Períodos I e II vivendo a infância plenamente: desenvolvimento físico, cognitivo, afetivo e social com projetos temáticos, metodologias ativas, autonomia, criatividade e socialização.</p>
+        <ul class="seg-list"><li>Maternal I e II</li><li>Período I e II</li><li>Aprender brincando</li><li>Tempo Integral disponível</li></ul>
+      </article>
+      <article class="seg-panel" id="seg-fund1">
+        <h3>Ensino Fundamental I</h3>
+        <p><strong>Curiosidades e descobertas para um aprendizado pleno.</strong> Do 1º ao 5º ano, alfabetização e multiletramentos com projetos, experiências significativas, espírito investigativo, pensamento crítico e protagonismo.</p>
+        <ul class="seg-list"><li>1º ao 5º ano</li><li>Alfabetização</li><li>Projetos e descobertas</li><li>Tempo Integral disponível</li></ul>
+      </article>
+      <article class="seg-panel" id="seg-fund2">
+        <h3>Ensino Fundamental II</h3>
+        <p><strong>Experiências e protagonismo do conhecimento.</strong> Do 6º ao 9º ano, pesquisa, investigação e resolução de problemas conectando cultura, cidadania, ciência e tecnologia — com transição tranquila para o Ensino Médio.</p>
+        <ul class="seg-list"><li>6º ao 9º ano</li><li>Ciência e tecnologia</li><li>Protagonismo</li><li>Esporte e projetos</li></ul>
+      </article>
+      <article class="seg-panel" id="seg-medio">
+        <h3>Ensino Médio</h3>
+        <p><strong>Conexões com a vida acadêmica, social e profissional.</strong> Da 1ª à 3ª série, dois itinerários formativos concomitantes (presencial e remoto mediado por tecnologia), Projeto de Vida e competências socioemocionais para preparar adultos para o mundo.</p>
+        <ul class="seg-list"><li>1ª à 3ª série</li><li>2 itinerários formativos</li><li>Projeto de Vida</li><li>Rumo à universidade</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- TEMPO INTEGRAL -->
+  <section class="section integral" id="tempo-integral">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Tempo Integral</span>
+        <h2>Um dia mais completo, uma formação mais completa</h2>
+        <p>Para estudantes da Educação Infantil e do Ensino Fundamental I: rotina ampliada, segura, acolhedora e organizada, planejada para cada faixa etária.</p>
+      </div>
+      <div class="integral-grid">
+        <article class="integral-card">
+          <h3>Segunda a sexta-feira</h3>
+          <div class="integral-time">7h às 18h45</div>
+          <p>Aprendizagem, acompanhamento pedagógico, alimentação, descanso, atividades esportivas e recreativas — tudo no mesmo lugar, com menos deslocamento e mais tranquilidade para a família.</p>
+          <a class="btn btn-yellow" href="https://wa.me/5561999839503?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20Tempo%20Integral%20do%20Col%C3%A9gio%20Paloma." target="_blank" rel="noopener">Perguntar sobre o Tempo Integral →</a>
+        </article>
+        <article class="integral-card">
+          <h3>Vantagens para a família</h3>
+          <ul class="benefits">
+            <li>✓ Segurança e tranquilidade</li>
+            <li>✓ Acompanhamento das atividades</li>
+            <li>✓ Alimentação e cuidados no dia</li>
+            <li>✓ Esporte e vida ativa</li>
+            <li>✓ Convivência e socialização</li>
+            <li>✓ Rotina mais organizada</li>
+            <li>✓ Descoberta de talentos</li>
+            <li>✓ Parceria família–colégio</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTRUTURA -->
+  <section class="section" id="estrutura">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Estrutura</span>
+        <h2>Aprender vai muito além da sala de aula</h2>
+        <p>Espaços completos para estudar, praticar esporte, brincar e conviver — tudo no mesmo lugar, em Santa Maria Sul.</p>
+      </div>
+      <div class="struct-grid">
+        <article class="struct s2"><div class="ico">🏊</div><h3>Duas piscinas aquecidas</h3><p>Recreação aquática do Maternal ao Ensino Médio, com conforto o ano todo.</p></article>
+        <article class="struct s3"><div class="ico">🏀</div><h3>Ginásio poliesportivo</h3><p>Amplo, com arquibancada: esporte, saúde e trabalho em equipe.</p></article>
+        <article class="struct s5"><div class="ico">🔬</div><h3>Laboratórios</h3><p>Ciências (química, física e biologia) e laboratório maker para aprender fazendo.</p></article>
+        <article class="struct s1"><div class="ico">📚</div><h3>Leitura + multimídia</h3><p>Sala de leitura e sala multimídia: livros e tecnologia a serviço do aprendizado.</p></article>
+        <article class="struct s4"><div class="ico">🛝</div><h3>Playground e convivência</h3><p>Áreas cobertas e descobertas para recreação, lazer e novas amizades.</p></article>
+        <article class="struct s6"><div class="ico">🍽️</div><h3>Refeitório + Cantinho dos Sonhos</h3><p>Alimentação, cuidado e um cantinho especial para imaginar.</p></article>
+      </div>
+      <div class="struct-list" aria-label="Mais estrutura do colégio">
+        <span>Salas amplas e arejadas</span><span>Mobiliário por faixa etária</span><span>Corredores amplos</span>
+        <span>Banheiros adaptados por idade e PcD</span><span>Área de convivência</span>
+      </div>
+      <div class="partners"><b>Parceiros de ensino:</b><span>FTD Educação</span><span>Descobrincar</span><span>Rabbit</span><span>OPEE · Projeto de Vida</span></div>
+    </div>
+  </section>
+
+  <!-- VIDA NO PALOMA -->
+  <section class="section" id="vida" style="padding-top:10px">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Vida no Paloma</span>
+        <h2>Aprender também acontece fora da sala</h2>
+        <p>Eventos, saídas pedagógicas e projetos que a comunidade escolar vive o ano inteiro. Acompanhe tudo no Instagram <strong>@colegiopalomaoficial</strong>.</p>
+      </div>
+      <div class="vida-grid">
+        <article class="vida-card"><time>30/10/2026</time><h3>Palestra sobre Bullying</h3><p>Conscientização e diálogo sobre respeito, empatia e convivência saudável.</p></article>
+        <article class="vida-card"><time>28/10/2026</time><h3>Saída pedagógica — STJ</h3><p>Alunos conhecendo de perto o Superior Tribunal de Justiça: cidadania, direitos e deveres.</p></article>
+        <article class="vida-card"><time>19/09/2026</time><h3>Festa da Família</h3><p>Um dia de união, carinho e conexão entre família e escola.</p></article>
+        <article class="vida-card"><time>13/06/2026</time><h3>Festa Junina</h3><p>Alegria, cultura e tradição com apresentações e danças típicas.</p></article>
+        <article class="vida-card"><time>24/04/2026</time><h3>Piquenique Literário</h3><p>A Educação Infantil em uma tarde de imaginação, aprendizado e encantamento.</p></article>
+        <article class="vida-card"><time>21/03/2026</time><h3>Feira do Conhecimento</h3><p>Projetos sobre hábitos saudáveis unindo aprendizado, criatividade e conscientização.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section depo" id="depoimentos">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Depoimentos reais</span>
+        <h2>Quem vive o Paloma, recomenda</h2>
+        <p>Histórias reais de ex-alunos, pais e professores — publicadas pelo próprio colégio.</p>
+      </div>
+      <div class="depo-grid">
+        <article class="depo-card"><div class="stars">★★★★★</div>
+          <blockquote>“Me formei no Colégio Paloma em 2019 e hoje curso Medicina na Universidade de Rio Verde. Graças aos conselhos e ensinamentos dos meus professores, conquistei esse sonho.”</blockquote>
+          <div class="depo-who"><span class="avatar" style="background:#0f47c4">LF</span><span><b>Luiz Felipe</b><span>Ex-aluno · Medicina</span></span></div>
+        </article>
+        <article class="depo-card"><div class="stars">★★★★★</div>
+          <blockquote>“Estudei no Paloma, sou empreendedora na cidade e hoje meus dois filhos também estudam aqui. A gratidão pela instituição fez com que eu a escolhesse para formar meus filhos.”</blockquote>
+          <div class="depo-who"><span class="avatar" style="background:#22a85c">CT</span><span><b>Camila Torres</b><span>Ex-aluna e mãe</span></span></div>
+        </article>
+        <article class="depo-card"><div class="stars">★★★★★</div>
+          <blockquote>“Fui professora nesta instituição por 18 anos. Sou grata a Deus pela oportunidade de trabalhar em um local com excelentes profissionais, que acolheu meus filhos desde pequenos.”</blockquote>
+          <div class="depo-who"><span class="avatar" style="background:#f59e0b">ER</span><span><b>Elinete Rodrigues</b><span>Ex-professora · 18 anos</span></span></div>
+        </article>
+        <article class="depo-card"><div class="stars">★★★★★</div>
+          <blockquote>“Escolhemos o Paloma pelo renome de qualidade de ensino. Os diferenciais são a qualidade, que supera muito as outras escolas, e a atenção e o cuidado com os alunos.”</blockquote>
+          <div class="depo-who"><span class="avatar" style="background:#7c3aed">AC</span><span><b>Ângela Clarice</b><span>Mãe de aluna · 1º ano B</span></span></div>
+        </article>
+        <article class="depo-card"><div class="stars">★★★★★</div>
+          <blockquote>“Confiamos ao Colégio Paloma nosso bem mais precioso. Matriculamos o Artur aos 4 anos e já se passaram 7 anos. Somos testemunhas do compromisso, responsabilidade e carinho.”</blockquote>
+          <div class="depo-who"><span class="avatar" style="background:#ec4899">RR</span><span><b>Roberta e Roberto</b><span>Pais de aluno</span></span></div>
+        </article>
+        <article class="depo-card"><div class="stars">★★★★★</div>
+          <blockquote>“Fui aluna do 1º ano do Fundamental até o 3º ano do Ensino Médio. Fui muito acolhida e amparada pelos professores e por toda a equipe, e aprendi valores para a vida.”</blockquote>
+          <div class="depo-who"><span class="avatar" style="background:#0ea5b7">LN</span><span><b>Letícia Nepomuceno</b><span>Ex-aluna</span></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATRÍCULA -->
+  <section class="section" id="matricula">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Matrículas abertas</span>
+        <h2>Garanta a vaga do seu filho</h2>
+        <p>Simples, sem burocracia e sem formulário complicado: fale com a nossa equipe e agende uma visita.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><div class="num">1</div><h3>Chame no WhatsApp</h3><p>Conte a idade e a série do seu filho. Respondemos rapidinho.</p></article>
+        <article class="step"><div class="num">2</div><h3>Agende uma visita</h3><p>Conheça a estrutura, a equipe e o clima do colégio de perto.</p></article>
+        <article class="step"><div class="num">3</div><h3>Tire suas dúvidas</h3><p>Valores, horários e condições direto com a secretaria.</p></article>
+        <article class="step"><div class="num">4</div><h3>Matricule e comece</h3><p>Bem-vindos à família Paloma — do Infantil ao Médio.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + CONTATO -->
+  <section class="section" id="contato" style="padding-top:10px">
+    <div class="wrap faq-contact">
+      <div>
+        <div class="section-head" style="margin-bottom:26px">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2>Dúvidas das famílias</h2>
+        </div>
+        <details><summary>Quais séries o colégio atende?</summary><p>Da Educação Infantil (Maternal I e II, Períodos I e II) ao Ensino Médio (1ª à 3ª série) — toda a jornada escolar em um só lugar, sem precisar trocar de escola a cada etapa.</p></details>
+        <details><summary>O colégio tem Tempo Integral?</summary><p>Tem! Para a Educação Infantil e o Ensino Fundamental I, de segunda a sexta-feira, das 7h às 18h45, com acompanhamento pedagógico, alimentação, descanso, esporte e recreação.</p></details>
+        <details><summary>Onde fica o Colégio Paloma?</summary><p>QR 307, Conjunto V, Lote 02 — Santa Maria Sul, Brasília/DF, CEP 72507-522.</p></details>
+        <details><summary>Como funcionam valores e condições?</summary><p>Mensalidades e condições são informadas pela secretaria, de acordo com a série. Atendimento de segunda a sexta, das 8h às 18h, e sábado, das 8h às 12h. Chame no WhatsApp (61) 99983-9503 ou ligue (61) 3393-2303.</p></details>
+        <details><summary>Posso visitar antes de matricular?</summary><p>Pode e deve! Agende uma visita pelo WhatsApp e conheça a estrutura, as piscinas aquecidas, o ginásio e a nossa equipe pessoalmente.</p></details>
+      </div>
+      <form class="contact-card" id="leadForm">
+        <h3>Fale com a nossa equipe</h3>
+        <p>Preencha rapidinho — a mensagem abre direto no WhatsApp do colégio. Sem cadastro, sem complicação.</p>
+        <label for="nome">Seu nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Ex.: Maria Silva" autocomplete="name" required>
+        <label for="segmento">Segmento de interesse</label>
+        <select id="segmento" name="segmento">
+          <option>Educação Infantil</option><option>Ensino Fundamental I</option>
+          <option>Ensino Fundamental II</option><option>Ensino Médio</option><option>Tempo Integral</option>
+        </select>
+        <label for="msg">Mensagem</label>
+        <textarea id="msg" name="msg" rows="3" placeholder="Quero informações sobre matrícula e agendar uma visita."></textarea>
+        <button class="btn btn-wa" type="submit">Enviar pelo WhatsApp →</button>
+        <div class="contact-info">
+          <span>📍 QR 307, Conj. V, Lt. 02 — Santa Maria Sul, DF · CEP 72507-522</span>
+          <span>📞 (61) 3393-2303 · WhatsApp (61) 99983-9503</span>
+          <span>✉️ secretaria@colegiopaloma.com.br</span>
+          <span>🕗 Secretaria: seg a sex, 8h–18h · sáb, 8h–12h</span>
+          <span>📷 @colegiopalomaoficial</span>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><span class="logo-plate foot-logo"><img class="logo-img" src="data:image/png;base64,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" alt="Colégio Paloma" width="384" height="100"></span><p style="max-width:340px">Desde 1992, cultivando sonhos com conhecimento. Do Infantil ao Médio, em Santa Maria Sul — DF.</p></div>
+      <div><b>Contato</b><p style="margin-top:8px">QR 307, Conj. V, Lt. 02<br>Santa Maria Sul — Brasília/DF · CEP 72507-522<br>(61) 3393-2303 · (61) 99983-9503<br>secretaria@colegiopaloma.com.br</p></div>
+      <div><b>Navegação</b><p style="margin-top:8px"><a href="#historia">História</a> · <a href="#segmentos">Segmentos</a><br><a href="#tempo-integral">Tempo Integral</a> · <a href="#estrutura">Estrutura</a><br><a href="#vida">Vida no Paloma</a> · <a href="#depoimentos">Depoimentos</a><br><a href="mailto:contato@colegiopaloma.com.br?subject=Curr%C3%ADculo%20%E2%80%94%20Trabalhe%20conosco">Trabalhe conosco</a></p></div>
+    </div>
+    <p class="demo-note">Página de demonstração criada pela MB Design para apresentação. Conteúdo baseado nas informações públicas do Colégio Paloma.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5561999839503?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20matr%C3%ADcula%20no%20Col%C3%A9gio%20Paloma." target="_blank" rel="noopener" aria-label="Falar com o Colégio Paloma no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.9 5.1 2.4 7.2L4.6 29l7.1-1.8c1.3.7 2.8 1 4.3 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm5.9 16.9c-.2.7-1.4 1.3-2 1.4-.5 0-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.1-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.6c.2 0 .5-.1.7.5l1 2.3c.1.2.1.4 0 .6l-.4.7-.5.5c-.1.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.4Z"/></svg>
+</a>
+
+<script>
+const burger=document.getElementById('burger'),menu=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>{const open=menu.classList.toggle('open');burger.setAttribute('aria-expanded',open);burger.textContent=open?'✕':'☰';});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.textContent='☰';burger.setAttribute('aria-expanded','false');}));
+
+document.querySelectorAll('.tab').forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+    document.querySelectorAll('.seg-panel').forEach(p=>p.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById('seg-'+tab.dataset.seg).classList.add('active');
+  });
+});
+
+document.getElementById('leadForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const nome=document.getElementById('nome').value.trim();
+  const seg=document.getElementById('segmento').value;
+  const msg=document.getElementById('msg').value.trim()||'Quero informações sobre matrícula e agendar uma visita.';
+  const texto=`Olá! Sou ${nome}. Tenho interesse em matrícula no Colégio Paloma (${seg}). ${msg}`;
+  window.open('https://wa.me/5561999839503?text='+encodeURIComponent(texto),'_blank','noopener');
+});
+
+/* ===== MOTION: reveal + count-up + progresso ===== */
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Barra de progresso de leitura */
+  var bar=document.createElement('div'); bar.id='scrollProgress'; bar.setAttribute('aria-hidden','true');
+  document.body.appendChild(bar);
+  var header=document.querySelector('header'), ticking=false;
+  function onScroll(){
+    var max=document.documentElement.scrollHeight-innerHeight;
+    bar.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';
+    if(header) header.classList.toggle('scrolled',scrollY>24);
+    ticking=false;
+  }
+  addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(onScroll);} },{passive:true});
+  onScroll();
+
+  /* Count-up só de números reais já no site */
+  function countUp(el,target,from,dur){
+    if(reduced){ el.textContent=target; return; }
+    var start=null;
+    function step(t){
+      if(!start) start=t;
+      var p=Math.min(1,(t-start)/dur), e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(from+(target-from)*e);
+      if(p<1) requestAnimationFrame(step); else el.textContent=target;
+    }
+    requestAnimationFrame(step);
+  }
+  var proofYear=document.querySelector('.hero-proof .proof b');
+  if(proofYear && proofYear.textContent.trim()==='1992'){
+    setTimeout(function(){ countUp(proofYear,1992,1900,1400); },650);
+  }
+
+  if(reduced || !('IntersectionObserver' in window)) return;
+
+  /* Reveal em cascata por grupo */
+  var groups=[
+    '.section-head','.hist-card','.tl','.mission','.value-chips span',
+    '.tabs','.seg-panel.active','.integral-card','.benefits li',
+    '.struct','.partners','.vida-card','.depo-card','.step','details','.contact-card','.contact-info > *'
+  ];
+  var els=[];
+  groups.forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el,i){
+      if(el.classList.contains('reveal')) return;
+      el.classList.add('reveal');
+      el.style.setProperty('--d', Math.min(i%6,5)*0.08+'s');
+      els.push(el);
+    });
+  });
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var el=en.target;
+      el.classList.add('in');
+      io.unobserve(el);
+      setTimeout(function(){ el.classList.add('settled'); },1100);
+      /* Anos da linha do tempo contam ao aparecer */
+      if(el.classList.contains('tl')){
+        var b=el.querySelector('b'), y=parseInt(b&&b.textContent,10);
+        if(y>1900) countUp(b,y,y-32,1100);
+      }
+    });
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(el){ io.observe(el); });
+})();
+
+</script>
+</body>
+</html>
